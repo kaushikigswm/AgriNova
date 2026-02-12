@@ -1,0 +1,6 @@
+streamlit==1.28.1
+flask==2.3.3
+flask-cors==4.0.0
+requests==2.31.0
+pillow==10.0.0  # For image handling
+sqlite3  # Built-in, no install needed
